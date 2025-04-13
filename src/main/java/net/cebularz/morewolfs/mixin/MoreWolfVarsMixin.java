@@ -67,7 +67,7 @@ public abstract class MoreWolfVarsMixin  {
             String crossbreed = CrossBreedingManager.getCrossbreedResult(wolfvariant,otherwolfvariant);
 
 
-            if (crossbreed !=null) {
+            if (crossbreed !=null && wolf.getRandom().nextInt(2)==0) {
 
                 CompoundTag nbt = new CompoundTag();
                 nbt.putString("variant", crossbreed);
