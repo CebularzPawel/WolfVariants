@@ -54,7 +54,7 @@ public class CrossBreedingManager extends SimpleJsonResourceReloadListener {
         event.addListener(new CrossBreedingManager());
     }
 
-    // Method to get the crossbreed result
+
     public static String getCrossbreedResult(String parent1, String parent2) {
         if (CROSSBREED_RULES.containsKey(parent1) && CROSSBREED_RULES.get(parent1).containsKey(parent2)) {
             return CROSSBREED_RULES.get(parent1).get(parent2);
@@ -62,6 +62,6 @@ public class CrossBreedingManager extends SimpleJsonResourceReloadListener {
         if (CROSSBREED_RULES.containsKey(parent2) && CROSSBREED_RULES.get(parent2).containsKey(parent1)) {
             return CROSSBREED_RULES.get(parent2).get(parent1);
         }
-        return null; // No match found
+        return null;
     }
 }

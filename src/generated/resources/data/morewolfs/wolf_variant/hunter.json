@@ -1,0 +1,6 @@
+{
+  "angry_texture": "morewolfs:entity/wolf/wolf_hunter_angry",
+  "biomes": "minecraft:nether_wastes",
+  "tame_texture": "morewolfs:entity/wolf/wolf_hunter_tame",
+  "wild_texture": "morewolfs:entity/wolf/wolf_hunter"
+}

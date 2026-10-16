@@ -1,8 +1,13 @@
-// 1.21	2025-03-16T12:01:39.98613	Registries
+// 1.21.1	2025-07-09T12:22:55.3755234	Registries
+a75c6da35930af9a277814d694b55e165b8e5954 data/morewolfs/wolf_variant/black_coat.json
 99f1ba25ce9e22b64d9eba456bb81b5095335487 data/morewolfs/wolf_variant/black_fluffy.json
+7a3252c6dc54f1cc1917c55242cb6280c52845b2 data/morewolfs/wolf_variant/brown_coat.json
 d5abdd4100be662e7b26b81f051cc5ebebbd969b data/morewolfs/wolf_variant/fluffy.json
 fbabf8bd50246c3a3965413956854f84bd412ead data/morewolfs/wolf_variant/ginger.json
 a5cb15ab231b771b069686c51e5246dc778ea344 data/morewolfs/wolf_variant/golden.json
+527bffd852ca3ca34216e3d6a2295ed6add0c454 data/morewolfs/wolf_variant/golden_fluffy.json
+b8308528eec9ca616e54ef17d01b2a92ba0350c4 data/morewolfs/wolf_variant/grey_coat.json
+416e8a2fd2b490dfaf90061bb91fafc95515d4e2 data/morewolfs/wolf_variant/hunter.json
 64b1240752b9a129ef685c9db604f305343b8acc data/morewolfs/wolf_variant/mountain.json
 77ecafbcde9761196f13aead1cf92144fe27b369 data/morewolfs/wolf_variant/patch.json
 8c2fdf14b139c8cd385394f085b591eb9919f88f data/morewolfs/wolf_variant/tricolor.json

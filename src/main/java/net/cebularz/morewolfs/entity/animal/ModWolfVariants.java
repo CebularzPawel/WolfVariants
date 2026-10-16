@@ -33,7 +33,15 @@ public class ModWolfVariants extends WolfVariants
 
     public static final ResourceKey<WolfVariant> TRICOLOR = createKey("tricolor");
 
+    public static final ResourceKey<WolfVariant> HUNTER = createKey("hunter");
 
+    public static final ResourceKey<WolfVariant> GOLDEN_FLUFFY = createKey("golden_fluffy");
+
+    public static final ResourceKey<WolfVariant> BLACK_COAT = createKey("black_coat");
+
+    public static final ResourceKey<WolfVariant> GREY_COAT = createKey("grey_coat");
+
+    public static final ResourceKey<WolfVariant> BROWN_COAT = createKey("brown_coat");
 
     private static ResourceKey<WolfVariant> createKey(String pName) {
         return ResourceKey.create(Registries.WOLF_VARIANT, ResourceLocation.fromNamespaceAndPath(MoreWolfs.MOD_ID,pName));
@@ -64,6 +72,11 @@ public class ModWolfVariants extends WolfVariants
         register(pContext, BLACK_FLUFFY, "wolf_black_fluffy", Biomes.BIRCH_FOREST);
         register(pContext, GINGER, "wolf_ginger", Biomes.CHERRY_GROVE);
         register(pContext, TRICOLOR, "wolf_tricolor", Biomes.SUNFLOWER_PLAINS);
+        register(pContext, HUNTER, "wolf_hunter", Biomes.NETHER_WASTES);
+        register(pContext, GOLDEN_FLUFFY, "wolf_golden_fluffy", Biomes.DRIPSTONE_CAVES);
+        register(pContext, BLACK_COAT, "wolf_black_coat", Biomes.DRIPSTONE_CAVES);
+        register(pContext, GREY_COAT, "wolf_grey_coat", Biomes.DRIPSTONE_CAVES);
+        register(pContext, BROWN_COAT, "wolf_brown_coat", Biomes.DRIPSTONE_CAVES);
 
     }
 }
