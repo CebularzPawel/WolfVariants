@@ -7,14 +7,14 @@ import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
 import net.minecraft.util.GsonHelper;
 import net.minecraft.util.profiling.ProfilerFiller;
-import net.minecraftforge.event.AddReloadListenerEvent;
-import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.fml.common.Mod;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.AddReloadListenerEvent;
 
 import java.util.HashMap;
 import java.util.Map;
 
-@Mod.EventBusSubscriber(modid = "morewolfs", bus = Mod.EventBusSubscriber.Bus.FORGE)
+@EventBusSubscriber(modid = "morewolfs")
 public class CrossBreedingManager extends SimpleJsonResourceReloadListener {
 
     private static final Map<String, Map<String, String>> CROSSBREED_RULES = new HashMap<>();

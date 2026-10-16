@@ -2,8 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "net.cebularz.morewolfs.mixin",
-  "compatibilityLevel": "JAVA_8",
-  "refmap": "morewolfs.refmap.json",
+  "compatibilityLevel": "JAVA_21",
   "mixins": [
     "MoreWolfVarsMixin"
   ],
