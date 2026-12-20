@@ -1,6 +1,6 @@
 {
   "angry_texture": "morewolfs:entity/wolf/wolf_brown_coat_angry",
-  "biomes": "minecraft:dripstone_caves",
+  "biomes": [],
   "tame_texture": "morewolfs:entity/wolf/wolf_brown_coat_tame",
   "wild_texture": "morewolfs:entity/wolf/wolf_brown_coat"
 }

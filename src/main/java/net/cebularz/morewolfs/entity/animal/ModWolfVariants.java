@@ -22,7 +22,7 @@ public class ModWolfVariants extends WolfVariants
 
     public static final ResourceKey<WolfVariant> PATCH = createKey("patch");
 
-    public static final ResourceKey<WolfVariant> FLUFFY = createKey("fluffy");
+    public static final ResourceKey<WolfVariant> BROWN_FLUFFY = createKey("brown_fluffy");
 
     public static final ResourceKey<WolfVariant> WHITE_FLUFFY = createKey("white_fluffy");
 
@@ -39,13 +39,30 @@ public class ModWolfVariants extends WolfVariants
 
     public static final ResourceKey<WolfVariant> BLACK_COAT = createKey("black_coat");
 
-    public static final ResourceKey<WolfVariant> GREY_COAT = createKey("grey_coat");
+    public static final ResourceKey<WolfVariant> GRAY_COAT = createKey("gray_coat");
 
     public static final ResourceKey<WolfVariant> BROWN_COAT = createKey("brown_coat");
+
+    public static final ResourceKey<WolfVariant> BLACK_BROWN_SPLASH = createKey("black_brown_splash");
+
+    public static final ResourceKey<WolfVariant> BLACK_WHITE_SPLASH = createKey("black_white_splash");
+
+    public static final ResourceKey<WolfVariant> WHITE_BROWN_SPLASH = createKey("white_brown_splash");
+
+    public static final ResourceKey<WolfVariant> WHITE_GRAY_SPLASH = createKey("white_gray_splash");
+
+    public static final ResourceKey<WolfVariant> WHITE_BLACK_SPLASH = createKey("white_black_splash");
+    public static final ResourceKey<WolfVariant> RED_SILKY = createKey("red_silky");
+    public static final ResourceKey<WolfVariant> GOLDEN_SILKY = createKey("golden_silky");
+    public static final ResourceKey<WolfVariant> BLACK_SILKY = createKey("black_silky");
+
 
     private static ResourceKey<WolfVariant> createKey(String pName) {
         return ResourceKey.create(Registries.WOLF_VARIANT, ResourceLocation.fromNamespaceAndPath(MoreWolfs.MOD_ID,pName));
     }
+
+    // Empty biome set: the variant never spawns naturally, only via crossbreeding.
+    private static final HolderSet<Biome> NO_SPAWN = HolderSet.direct();
 
     static void register(BootstrapContext<WolfVariant> pContext, ResourceKey<WolfVariant> pKey, String pName, ResourceKey<Biome> pSpawnBiome) {
         register(pContext, pKey, pName, (HolderSet)HolderSet.direct(new Holder[]{pContext.lookup(Registries.BIOME).getOrThrow(pSpawnBiome)}));
@@ -63,20 +80,28 @@ public class ModWolfVariants extends WolfVariants
     }
 
     public static void bootstrap(BootstrapContext<WolfVariant> pContext) {
-        register(pContext, WHITESPOTTED, "wolf_white_spotted", Biomes.STONY_SHORE);
+        register(pContext, WHITESPOTTED, "wolf_white_spotted", NO_SPAWN);
         register(pContext, MOUNTAIN, "wolf_mountain", Biomes.MEADOW);
         register(pContext, GOLDEN, "wolf_golden", Biomes.FLOWER_FOREST);
         register(pContext, PATCH, "wolf_patch", Biomes.PLAINS);
-        register(pContext, FLUFFY, "wolf_fluffy", Biomes.DARK_FOREST);
+        register(pContext, BROWN_FLUFFY, "wolf_brown_fluffy", Biomes.DARK_FOREST);
         register(pContext, WHITE_FLUFFY, "wolf_white_fluffy", Biomes.SNOWY_PLAINS);
         register(pContext, BLACK_FLUFFY, "wolf_black_fluffy", Biomes.BIRCH_FOREST);
         register(pContext, GINGER, "wolf_ginger", Biomes.CHERRY_GROVE);
         register(pContext, TRICOLOR, "wolf_tricolor", Biomes.SUNFLOWER_PLAINS);
-        register(pContext, HUNTER, "wolf_hunter", Biomes.NETHER_WASTES);
-        register(pContext, GOLDEN_FLUFFY, "wolf_golden_fluffy", Biomes.DRIPSTONE_CAVES);
-        register(pContext, BLACK_COAT, "wolf_black_coat", Biomes.DRIPSTONE_CAVES);
-        register(pContext, GREY_COAT, "wolf_grey_coat", Biomes.DRIPSTONE_CAVES);
-        register(pContext, BROWN_COAT, "wolf_brown_coat", Biomes.DRIPSTONE_CAVES);
+        register(pContext, HUNTER, "wolf_hunter", NO_SPAWN);
+        register(pContext, GOLDEN_FLUFFY, "wolf_golden_fluffy", NO_SPAWN);
+        register(pContext, BLACK_COAT, "wolf_black_coat", NO_SPAWN);
+        register(pContext, GRAY_COAT, "wolf_gray_coat", NO_SPAWN);
+        register(pContext, BROWN_COAT, "wolf_brown_coat", NO_SPAWN);
+        register(pContext, BLACK_BROWN_SPLASH, "wolf_black_brown_splash", NO_SPAWN);
+        register(pContext, BLACK_WHITE_SPLASH, "wolf_black_white_splash", NO_SPAWN);
+        register(pContext, WHITE_BROWN_SPLASH, "wolf_white_brown_splash", NO_SPAWN);
+        register(pContext, WHITE_GRAY_SPLASH, "wolf_white_gray_splash", NO_SPAWN);
+        register(pContext, WHITE_BLACK_SPLASH, "wolf_white_black_splash", NO_SPAWN);
+        register(pContext, RED_SILKY, "wolf_red_silky", NO_SPAWN);
+        register(pContext, GOLDEN_SILKY, "wolf_golden_silky", NO_SPAWN);
+        register(pContext, BLACK_SILKY, "wolf_black_silky", NO_SPAWN);
 
     }
 }

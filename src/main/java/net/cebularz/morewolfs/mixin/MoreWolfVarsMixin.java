@@ -64,13 +64,13 @@ public abstract class MoreWolfVarsMixin  {
 
 
 
-            String crossbreed = CrossBreedingManager.getCrossbreedResult(wolfvariant,otherwolfvariant);
+            CrossBreedingManager.Rule crossbreed = CrossBreedingManager.getCrossbreedRule(wolfvariant,otherwolfvariant);
 
 
-            if (crossbreed !=null && wolf.getRandom().nextInt(2)==0) {
+            if (crossbreed != null && wolf.getRandom().nextFloat() < crossbreed.chance()) {
 
                 CompoundTag nbt = new CompoundTag();
-                nbt.putString("variant", crossbreed);
+                nbt.putString("variant", crossbreed.result());
 
                 wolf.readAdditionalSaveData(nbt);
             }

@@ -1,27 +1,27 @@
-[09lip2025 12:22:48.041] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\HARDPC\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, morewolfs, --all, --output, C:\Users\HARDPC\Desktop\WolfVariants\src\generated\resources, --existing, C:\Users\HARDPC\Desktop\WolfVariants\src\main\resources, --mixin.config, mixins.morewolfsmixins.json]
-[09lip2025 12:22:48.043] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.2+13-LTS
-[09lip2025 12:22:48.044] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.2 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
-[09lip2025 12:22:48.141] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
-[09lip2025 12:22:48.234] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/HARDPC/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
-[09lip2025 12:22:49.107] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[09lip2025 12:22:49.864] [main/INFO] [mixin/]: Compatibility level JAVA_8 specified by mixins.morewolfsmixins.json is lower than the default level supported by the current mixin service (JAVA_16).
-[09lip2025 12:22:49.868] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\HARDPC\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, morewolfs, --all, --output, C:\Users\HARDPC\Desktop\WolfVariants\src\generated\resources, --existing, C:\Users\HARDPC\Desktop\WolfVariants\src\main\resources]
-[09lip2025 12:22:49.888] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
-[09lip2025 12:22:49.889] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
-[09lip2025 12:22:49.894] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
-[09lip2025 12:22:49.895] [main/INFO] [mixin/]: Selecting config mixins.morewolfsmixins.json
-[09lip2025 12:22:49.898] [main/WARN] [mixin/]: Reference map 'morewolfs.refmap.json' for mixins.morewolfsmixins.json could not be read. If this is a development environment you can ignore this message
-[09lip2025 12:22:49.899] [main/INFO] [mixin/]: Preparing mixins.morewolfsmixins.json (1)
-[09lip2025 12:22:49.925] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[09lip2025 12:22:53.316] [main/INFO] [mixin/]: Mixing MoreWolfVarsMixin from mixins.morewolfsmixins.json into net.minecraft.world.entity.animal.Wolf
-[09lip2025 12:22:53.347] [main/WARN] [mixin/]: mixins.morewolfsmixins.json:MoreWolfVarsMixin: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_8 supports class version 52)
-[09lip2025 12:22:54.685] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 52.1.0, for MC 1.21.1 with MCP 20240808.132146
-[09lip2025 12:22:54.685] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v52.1.0 Initialized
-[09lip2025 12:22:54.702] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
-[09lip2025 12:22:54.913] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [morewolfs]
-[09lip2025 12:22:54.979] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/HARDPC/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1/forge-1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1.jar%230!/assets/.mcassetsroot' uses unexpected schema
-[09lip2025 12:22:54.980] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/HARDPC/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1/forge-1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1.jar%230!/data/.mcassetsroot' uses unexpected schema
-[09lip2025 12:22:55.082] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
-[09lip2025 12:22:55.373] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 291 ms
-[09lip2025 12:22:55.374] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 292 ms
-[09lip2025 12:22:55.378] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 14, old count: 12, new count: 15, removed stale: 0, written: 2
+[20gru2026 11:47:56.204] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\HARDPC\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, morewolfs, --all, --output, C:\Users\HARDPC\Desktop\WolfVariants-neoforge\src\generated\resources, --existing, C:\Users\HARDPC\Desktop\WolfVariants-neoforge\src\main\resources, --mixin.config, mixins.morewolfsmixins.json]
+[20gru2026 11:47:56.207] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.2+13-LTS
+[20gru2026 11:47:56.207] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.2 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
+[20gru2026 11:47:56.313] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
+[20gru2026 11:47:56.445] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/HARDPC/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
+[20gru2026 11:47:57.578] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[20gru2026 11:47:58.390] [main/INFO] [mixin/]: Compatibility level JAVA_8 specified by mixins.morewolfsmixins.json is lower than the default level supported by the current mixin service (JAVA_16).
+[20gru2026 11:47:58.394] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\HARDPC\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, morewolfs, --all, --output, C:\Users\HARDPC\Desktop\WolfVariants-neoforge\src\generated\resources, --existing, C:\Users\HARDPC\Desktop\WolfVariants-neoforge\src\main\resources]
+[20gru2026 11:47:58.422] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
+[20gru2026 11:47:58.424] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[20gru2026 11:47:58.429] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[20gru2026 11:47:58.429] [main/INFO] [mixin/]: Selecting config mixins.morewolfsmixins.json
+[20gru2026 11:47:58.432] [main/WARN] [mixin/]: Reference map 'morewolfs.refmap.json' for mixins.morewolfsmixins.json could not be read. If this is a development environment you can ignore this message
+[20gru2026 11:47:58.433] [main/INFO] [mixin/]: Preparing mixins.morewolfsmixins.json (1)
+[20gru2026 11:47:58.461] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20gru2026 11:48:01.826] [main/INFO] [mixin/]: Mixing MoreWolfVarsMixin from mixins.morewolfsmixins.json into net.minecraft.world.entity.animal.Wolf
+[20gru2026 11:48:01.854] [main/WARN] [mixin/]: mixins.morewolfsmixins.json:MoreWolfVarsMixin: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_8 supports class version 52)
+[20gru2026 11:48:03.152] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 52.1.0, for MC 1.21.1 with MCP 20240808.132146
+[20gru2026 11:48:03.152] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v52.1.0 Initialized
+[20gru2026 11:48:03.178] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
+[20gru2026 11:48:03.408] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [morewolfs]
+[20gru2026 11:48:03.464] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/HARDPC/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1/forge-1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1.jar%230!/assets/.mcassetsroot' uses unexpected schema
+[20gru2026 11:48:03.464] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/HARDPC/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1/forge-1.21.1-52.1.0_mapped_parchment_2024.11.17-1.21.1.jar%230!/data/.mcassetsroot' uses unexpected schema
+[20gru2026 11:48:03.579] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[20gru2026 11:48:03.869] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 289 ms
+[20gru2026 11:48:03.869] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 289 ms
+[20gru2026 11:48:03.872] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 22, old count: 22, new count: 23, removed stale: 0, written: 0

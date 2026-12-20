@@ -2,15 +2,20 @@
   "crossbreeding_rules": {
     "morewolfs:white_spotted": {
       "morewolfs:mountain": "morewolfs:patch",
-      "morewolfs:fluffy": "morewolfs:white_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:white_fluffy",
       "morewolfs:tricolor": "morewolfs:patch",
-      "morewolfs:patch": "morewolfs:tricolor"
+      "morewolfs:patch": "morewolfs:tricolor",
+      "morewolfs:brown_coat": "morewolfs:white_brown_splash",
+      "minecraft:black": "morewolfs:white_black_splash",
+      "morewolfs:black_coat": "morewolfs:white_black_splash",
+      "morewolfs:gray_coat": "morewolfs:white_gray_splash",
+      "morewolfs:black_fluffy": "morewolfs:black_white_splash"
     },
     "morewolfs:mountain": {
       "morewolfs:white_spotted": "morewolfs:patch",
       "minecraft:spotted": "morewolfs:patch",
       "morewolfs:patch": "morewolfs:tricolor",
-      "morewolfs:fluffy": "morewolfs:black_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:black_fluffy",
       "minecraft:black": "morewolfs:hunter",
       "morewolfs:ginger": "morewolfs:hunter",
       "minecraft:pale": "morewolfs:patch",
@@ -22,29 +27,51 @@
     "morewolfs:patch": {
       "morewolfs:mountain": "morewolfs:tricolor",
       "morewolfs:white_spotted": "morewolfs:tricolor",
-      "minecraft:spotted": "morewolfs:tricolor"
+      "minecraft:spotted": "morewolfs:tricolor",
+      "morewolfs:gray_coat": "morewolfs:white_gray_splash"
     },
-    "morewolfs:fluffy": {
+    "morewolfs:brown_fluffy": {
       "morewolfs:white_spotted": "morewolfs:white_fluffy",
       "morewolfs:mountain": "morewolfs:black_fluffy",
       "minecraft:black": "morewolfs:black_fluffy",
       "minecraft:pale": "morewolfs:white_fluffy",
       "minecraft:snowy": "morewolfs:white_fluffy",
-      "minecraft:ashen": "morewolfs:white_fluffy"
+      "minecraft:ashen": "morewolfs:white_fluffy",
+      "morewolfs:ginger": "morewolfs:golden_fluffy",
+      "morewolfs:golden": "morewolfs:golden_fluffy",
+      "morewolfs:tricolor": "morewolfs:white_brown_splash",
+      "morewolfs:black_brown_splash": {
+        "result": "morewolfs:red_silky",
+        "chance": 0.25
+      }
     },
     "morewolfs:white_fluffy": {
       "minecraft:black": "morewolfs:black_fluffy",
-      "minecraft:woods": "morewolfs:fluffy",
+      "minecraft:woods": "morewolfs:brown_fluffy",
       "morewolfs:ginger": "morewolfs:golden_fluffy",
-      "morewolfs:golden": "morewolfs:golden_fluffy"
+      "morewolfs:golden": "morewolfs:golden_fluffy",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      }
     },
     "morewolfs:black_fluffy": {
       "minecraft:pale": "morewolfs:white_fluffy",
       "minecraft:snowy": "morewolfs:white_fluffy",
       "minecraft:ashen": "morewolfs:white_fluffy",
-      "minecraft:woods": "morewolfs:fluffy",
+      "minecraft:woods": "morewolfs:brown_fluffy",
       "morewolfs:ginger": "morewolfs:brown_fluffy",
-      "morewolfs:golden": "morewolfs:brown_fluffy"
+      "morewolfs:golden": "morewolfs:brown_fluffy",
+      "morewolfs:brown_coat": "morewolfs:black_brown_splash",
+      "morewolfs:white_spotted": "morewolfs:black_white_splash",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      },
+      "morewolfs:golden_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      }
     },
     "morewolfs:ginger": {
       "minecraft:chestnut": "morewolfs:golden",
@@ -53,28 +80,37 @@
       "morewolfs:brown_fluffy": "morewolfs:golden_fluffy",
       "morewolfs:white_fluffy": "morewolfs:golden_fluffy",
       "morewolfs:black_fluffy": "morewolfs:brown_fluffy",
-      "minecraft:rusty": "morewolfs:golden"
+      "minecraft:rusty": "morewolfs:golden",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      }
     },
     "morewolfs:tricolor": {
       "morewolfs:white_spotted": "morewolfs:patch",
       "minecraft:pale": "morewolfs:patch",
       "minecraft:ashen": "morewolfs:patch",
-      "minecraft:snowy": "morewolfs:patch"
+      "minecraft:snowy": "morewolfs:patch",
+      "minecraft:black": "morewolfs:white_black_splash",
+      "morewolfs:gray_coat": "morewolfs:white_gray_splash",
+      "morewolfs:brown_fluffy": "morewolfs:white_brown_splash"
     },
     "minecraft:pale": {
       "morewolfs:mountain": "morewolfs:patch",
       "minecraft:spotted": "morewolfs:white_spotted",
-      "morewolfs:fluffy": "morewolfs:white_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:white_fluffy",
       "morewolfs:black_fluffy": "morewolfs:white_fluffy",
       "morewolfs:tricolor": "morewolfs:patch",
       "minecraft:woods": "morewolfs:patch",
-      "morewolfs:black_coat": "morewolfs:grey_coat"
+      "morewolfs:black_coat": "morewolfs:gray_coat",
+      "morewolfs:brown_coat": "morewolfs:white_brown_splash",
+      "minecraft:black": "morewolfs:black_white_splash"
     },
     "minecraft:woods": {
       "morewolfs:ginger": "morewolfs:golden",
       "minecraft:spotted": "morewolfs:white_spotted",
-      "morewolfs:white_fluffy": "morewolfs:fluffy",
-      "morewolfs:black_fluffy": "morewolfs:fluffy",
+      "morewolfs:white_fluffy": "morewolfs:brown_fluffy",
+      "morewolfs:black_fluffy": "morewolfs:brown_fluffy",
       "minecraft:pale": "morewolfs:patch",
       "minecraft:black": "morewolfs:mountain",
       "morewolfs:mountain": "morewolfs:brown_coat",
@@ -83,29 +119,48 @@
     "morewolfs:golden": {
       "morewolfs:brown_fluffy": "morewolfs:golden_fluffy",
       "morewolfs:white_fluffy": "morewolfs:golden_fluffy",
-      "morewolfs:black_fluffy": "morewolfs:brown_fluffy"
+      "morewolfs:black_fluffy": "morewolfs:brown_fluffy",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      },
+      "morewolfs:black_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      }
     },
     "minecraft:black": {
-      "morewolfs:fluffy": "morewolfs:black_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:black_fluffy",
       "morewolfs:white_fluffy": "morewolfs:black_fluffy",
       "morewolfs:mountain": "morewolfs:hunter",
-      "minecraft:woods": "morewolfs:mountain"
+      "minecraft:woods": "morewolfs:mountain",
+      "morewolfs:white_spotted": "morewolfs:white_black_splash",
+      "morewolfs:tricolor": "morewolfs:white_black_splash",
+      "morewolfs:brown_coat": "morewolfs:black_brown_splash",
+      "minecraft:pale": "morewolfs:black_white_splash",
+      "minecraft:snowy": "morewolfs:black_white_splash",
+      "morewolfs:white_brown_splash": "morewolfs:white_black_splash",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      }
     },
     "minecraft:snowy": {
-      "morewolfs:fluffy": "morewolfs:white_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:white_fluffy",
       "morewolfs:black_fluffy": "morewolfs:white_fluffy",
       "minecraft:spotted": "morewolfs:white_spotted",
       "morewolfs:tricolor": "morewolfs:patch",
       "morewolfs:mountain": "morewolfs:black_coat",
-      "morewolfs:black_coat": "morewolfs:grey_coat"
+      "morewolfs:black_coat": "morewolfs:gray_coat",
+      "minecraft:black": "morewolfs:black_white_splash"
     },
     "minecraft:ashen": {
-      "morewolfs:fluffy": "morewolfs:white_fluffy",
+      "morewolfs:brown_fluffy": "morewolfs:white_fluffy",
       "morewolfs:black_fluffy": "morewolfs:white_fluffy",
       "minecraft:spotted": "morewolfs:white_spotted",
       "morewolfs:tricolor": "morewolfs:patch",
       "morewolfs:mountain": "morewolfs:black_coat",
-      "morewolfs:black_coat": "morewolfs:grey_coat"
+      "morewolfs:black_coat": "morewolfs:gray_coat"
     },
     "minecraft:chestnut": {
       "morewolfs:ginger": "morewolfs:golden"
@@ -123,16 +178,97 @@
       "minecraft:snowy": "morewolfs:white_spotted",
       "minecraft:ashen": "morewolfs:white_spotted"
     },
-    "morewolfs:brown_fluffy": {
-      "morewolfs:ginger": "morewolfs:golden_fluffy",
-      "morewolfs:golden": "morewolfs:golden_fluffy"
-    },
     "morewolfs:black_coat": {
-      "minecraft:ashen": "morewolfs:grey_coat",
-      "minecraft:snowy": "morewolfs:grey_coat",
-      "minecraft:pale": "morewolfs:grey_coat",
+      "minecraft:ashen": "morewolfs:gray_coat",
+      "minecraft:snowy": "morewolfs:gray_coat",
+      "minecraft:pale": "morewolfs:gray_coat",
       "minecraft:rusty": "morewolfs:brown_coat",
-      "minecraft:woods": "morewolfs:brown_coat"
+      "minecraft:woods": "morewolfs:brown_coat",
+      "morewolfs:white_spotted": "morewolfs:white_black_splash",
+      "morewolfs:white_gray_splash": "morewolfs:black_white_splash",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      }
+    },
+    "morewolfs:brown_coat": {
+      "morewolfs:white_spotted": "morewolfs:white_brown_splash",
+      "minecraft:pale": "morewolfs:white_brown_splash",
+      "minecraft:black": "morewolfs:black_brown_splash",
+      "morewolfs:hunter": "morewolfs:black_brown_splash",
+      "morewolfs:black_fluffy": "morewolfs:black_brown_splash",
+      "morewolfs:white_black_splash": "morewolfs:white_brown_splash",
+      "morewolfs:black_white_splash": "morewolfs:black_brown_splash",
+      "morewolfs:golden_fluffy": {
+        "result": "morewolfs:red_silky",
+        "chance": 0.25
+      },
+      "morewolfs:golden_silky": {
+        "result": "morewolfs:red_silky",
+        "chance": 0.25
+      }
+    },
+    "morewolfs:hunter": {
+      "morewolfs:brown_coat": "morewolfs:black_brown_splash",
+      "morewolfs:red_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      },
+      "morewolfs:golden_silky": {
+        "result": "morewolfs:black_silky",
+        "chance": 0.25
+      }
+    },
+    "morewolfs:gray_coat": {
+      "morewolfs:white_spotted": "morewolfs:white_gray_splash",
+      "morewolfs:tricolor": "morewolfs:white_gray_splash",
+      "morewolfs:patch": "morewolfs:white_gray_splash",
+      "morewolfs:black_white_splash": "morewolfs:white_gray_splash"
+    },
+    "morewolfs:black_brown_splash": {
+      "morewolfs:white_gray_splash": "morewolfs:white_brown_splash",
+      "morewolfs:white_black_splash": "morewolfs:black_white_splash",
+      "morewolfs:golden_fluffy": {
+        "result": "morewolfs:red_silky",
+        "chance": 0.25
+      }
+    },
+    "morewolfs:white_gray_splash": {
+      "morewolfs:black_brown_splash": "morewolfs:white_brown_splash",
+      "morewolfs:black_white_splash": "morewolfs:white_black_splash",
+      "morewolfs:black_coat": "morewolfs:black_white_splash"
+    },
+    "morewolfs:white_black_splash": {
+      "morewolfs:brown_coat": "morewolfs:white_brown_splash",
+      "morewolfs:white_brown_splash": "morewolfs:white_gray_splash",
+      "morewolfs:black_brown_splash": "morewolfs:black_white_splash"
+    },
+    "morewolfs:black_white_splash": {
+      "morewolfs:white_gray_splash": "morewolfs:white_black_splash",
+      "morewolfs:gray_coat": "morewolfs:white_gray_splash",
+      "morewolfs:white_brown_splash": "morewolfs:black_brown_splash",
+      "morewolfs:brown_coat": "morewolfs:black_brown_splash"
+    },
+    "morewolfs:white_brown_splash": {
+      "minecraft:black": "morewolfs:white_black_splash",
+      "morewolfs:white_black_splash": "morewolfs:white_gray_splash",
+      "morewolfs:black_white_splash": "morewolfs:black_brown_splash"
+    },
+    "morewolfs:golden_fluffy": {
+      "morewolfs:red_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      },
+      "morewolfs:black_silky": {
+        "result": "morewolfs:golden_silky",
+        "chance": 0.25
+      }
+    },
+    "morewolfs:golden_silky": {
+      "morewolfs:black_silky": {
+        "result": "morewolfs:red_silky",
+        "chance": 0.25
+      }
     }
   }
 }
