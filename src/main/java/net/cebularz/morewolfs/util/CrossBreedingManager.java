@@ -55,7 +55,9 @@ public class CrossBreedingManager extends SimpleJsonResourceReloadListener {
                     }
                 }
 
-                CROSSBREED_RULES.put(parent1, pairMap);
+                // Merge, so several files (other mods, datapacks) can add recipes for the same parent.
+                // If two files define the exact same pair, the one loaded later wins.
+                CROSSBREED_RULES.computeIfAbsent(parent1, key -> new HashMap<>()).putAll(pairMap);
             }
         }
 
@@ -68,6 +70,11 @@ public class CrossBreedingManager extends SimpleJsonResourceReloadListener {
         event.addListener(new CrossBreedingManager());
     }
 
+
+    /** All loaded rules: first parent -> (second parent -> rule). Read-only view. */
+    public static Map<String, Map<String, Rule>> getAllRules() {
+        return java.util.Collections.unmodifiableMap(CROSSBREED_RULES);
+    }
 
     public static Rule getCrossbreedRule(String parent1, String parent2) {
         if (CROSSBREED_RULES.containsKey(parent1) && CROSSBREED_RULES.get(parent1).containsKey(parent2)) {

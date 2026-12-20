@@ -2,7 +2,10 @@ package net.cebularz.morewolfs;
 
 import com.mojang.logging.LogUtils;
 import net.cebularz.morewolfs.client.renderer.ModWolfRenderer;
+import net.cebularz.morewolfs.item.ModItems;
+import net.cebularz.morewolfs.network.ModNetwork;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.common.MinecraftForge;
@@ -20,7 +23,7 @@ import org.slf4j.Logger;
 public class MoreWolfs
 {
     public static final String MOD_ID = "morewolfs";
-    private static final Logger LOGGER = LogUtils.getLogger();
+    public static final Logger LOGGER = LogUtils.getLogger();
 
     public MoreWolfs()
     {
@@ -28,6 +31,8 @@ public class MoreWolfs
         modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);
+        ModItems.register(modEventBus);
+        ModNetwork.register();
 
     }
 
@@ -39,10 +44,11 @@ public class MoreWolfs
 
     }
 
-    // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(ModItems.WOLF_TOME);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
